@@ -1,0 +1,73 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#2F2218;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.contenedor{
+    width:70%;
+    max-width:900px;
+    margin:20px auto;
+    background:white;
+    text-align:center;
+    padding:30px;
+}
+
+.perfil{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+h1{
+    margin-top:10px;
+    font-size:40px;
+}
+
+.usuario{
+    color:gray;
+    margin-bottom:20px;
+}
+
+.galeria{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.galeria img{
+    width:50px;
+    height:50px;
+    object-fit:cover;
+    border:2px solid black;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+.practicas{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+.boton{
+    background:black;
+    color:white;
+    text-decoration:none;
+    padding:10px 25px;
+    border-radius:4px;
+    transition:0.3s;
+}
+
+.boton:hover{
+    transform:scale(1.05);
+}

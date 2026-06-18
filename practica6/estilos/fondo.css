@@ -1,0 +1,19 @@
+body{
+	background: url("../img/fondo.webp");
+	font-family: verdana;
+}
+
+div{
+	width: 70%;
+	background: white;
+	margin: 15px auto;
+	padding: 15px;
+	border-radius: 20px;
+	border: 1px solid #505454;
+}
+
+div:hover{
+	background: black;
+	color: white;
+
+}
